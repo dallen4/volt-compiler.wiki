@@ -2,8 +2,37 @@ Here we will discuss the details, semantics, and syntactic rules of the volt syn
 
 ## Keywords
 ### Match Cases & Equivalents
-### Access States
+**wildcard**
+
+`match /chatRooms/{chatRoom}`
+
+**recursive wildcard**
+
+`match /chatRooms/{chatRoom=**}`
+
+**document id**
+
+`match /chatRooms/75843750`
+
+### Volt Access States
+`public`
+
+`protected`
+
+`restricted`
+
+`private`
+
+`none`
+
 ### Document Variables
+`required` and `optional`
+ * *default*: optional
+
+
+`static` and `dynamic`
+ * *default*: dynamic
+
 
 ## Syntax Example
 ```
