@@ -16,6 +16,7 @@ The current token types as examples are as follows:
 	{ type: 'paren', value: '('	},
 	{ type: 'colon', value: ':'	},
 	{ type: 'semi', value: ';'	},
+	{ type: 'cond', value: '=='	},
 ]
 ```
 
